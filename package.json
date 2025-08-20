@@ -1,0 +1,26 @@
+{
+  "name": "skill-assessment-app",
+  "version": "1.0.0",
+  "description": "Production-ready skill assessment application",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start"
+  },
+  "keywords": [
+    "skill-assessment",
+    "react",
+    "nodejs"
+  ],
+  "author": "Senior Software Architect",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  },
+  "dependencies": {
+    "convex": "^1.25.4"
+  }
+}
